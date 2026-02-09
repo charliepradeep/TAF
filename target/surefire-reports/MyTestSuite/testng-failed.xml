@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [MyTestSuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <parameter name="automationType" value="MOBILE"/>
+  <test thread-count="5" name="MyTests(failed)" verbose="0">
+    <classes>
+      <class name="tests.mobile.MessageTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="checkMessageFlow"/>
+          <include name="navigate"/>
+        </methods>
+      </class> <!-- tests.mobile.MessageTest -->
+    </classes>
+  </test> <!-- MyTests(failed) -->
+</suite> <!-- Failed suite [MyTestSuite] -->

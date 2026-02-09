@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-03T17:14:27 IST" name="MyTestSuite" finished-at="2026-02-03T17:14:32 IST" duration-ms="5649">
+    <groups>
+    </groups>
+    <test started-at="2026-02-03T17:14:27 IST" name="MyTests" finished-at="2026-02-03T17:14:32 IST" duration-ms="5649">
+      <class name="tests.mobile.MessageTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:tests.mobile.MessageTest@4dbb42b7]" started-at="2026-02-03T17:14:27 IST" name="setUp" finished-at="2026-02-03T17:14:32 IST" duration-ms="5041" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[MOBILE]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="navigate()[pri:0, instance:tests.mobile.MessageTest@4dbb42b7]" started-at="2026-02-03T17:14:32 IST" name="navigate" finished-at="2026-02-03T17:14:32 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- navigate -->
+        <test-method signature="checkMessageFlow()[pri:0, instance:tests.mobile.MessageTest@4dbb42b7]" started-at="2026-02-03T17:14:32 IST" name="checkMessageFlow" finished-at="2026-02-03T17:14:32 IST" duration-ms="26" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkMessageFlow -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:tests.mobile.MessageTest@4dbb42b7]" started-at="2026-02-03T17:14:32 IST" name="tearDown" finished-at="2026-02-03T17:14:32 IST" duration-ms="512" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkMessageFlow status=SUCCESS method=MessageTest.checkMessageFlow()[pri:0, instance:tests.mobile.MessageTest@4dbb42b7] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.mobile.MessageTest -->
+    </test> <!-- MyTests -->
+  </suite> <!-- MyTestSuite -->
+</testng-results>

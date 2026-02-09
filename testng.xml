@@ -1,0 +1,11 @@
+<!DOCTYPE suite SYSTEM "https://testng.org" >
+<suite name="MyTestSuite" verbose="1" >
+    <parameter name="automationType"  value="WEB"/>
+    <test name="MyTests" >
+        <classes>
+            <!-- Add your class names here -->
+            <!--<class name="tests.mobile.MessageTest" />-->
+            <class name="tests.web.LoginTest"/>
+        </classes>
+    </test>
+</suite>
